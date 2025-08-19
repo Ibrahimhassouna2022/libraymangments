@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="749.0" prefWidth="1802.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AdminDashoradController">
+    <stylesheets>
+        <URL value="@/Style/admindashorad.css" />
+    </stylesheets>
+   <children>
+      <AnchorPane layoutX="200.0" layoutY="37.0" prefHeight="728.0" prefWidth="1786.0" style="-fx-background-color: #006083;" AnchorPane.bottomAnchor="4.0" AnchorPane.leftAnchor="8.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="8.0">
+         <children>
+            <BorderPane layoutX="230.0" layoutY="69.0" prefHeight="200.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <top>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: white; -fx-border-width: 4; -fx-border-color: #006083;" BorderPane.alignment="CENTER">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="900.0">
+                           <children>
+                              <ImageView fx:id="UserProfileImage" fitHeight="53.0" fitWidth="77.0" onMouseClicked="#ShowUserProfileStage" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/IMG-20240821-WA0007.jpg" />
+                                 </image></ImageView>
+                              <Label fx:id="UserProfileFullname" prefWidth="200.0" text="User Full Name" />
+                           </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" />
+                           </padding>
+                        </VBox>
+                        <VBox alignment="CENTER_RIGHT" prefHeight="200.0" prefWidth="900.0">
+                           <children>
+                              <ImageView fitHeight="50.0" fitWidth="29.0" onMouseClicked="#Logout" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/IMG-20220806-WA0020.jpg" />
+                                 </image></ImageView>
+                           </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" />
+                           </padding>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </top>
+               <left>
+                  <VBox prefHeight="200.0" prefWidth="200.0" spacing="2.0" style="-fx-background-color: white; -fx-border-width: 4; -fx-border-color: #006083;" BorderPane.alignment="CENTER">
+                     <children>
+                        <Label fx:id="SidebareHome" alignment="CENTER" onMouseClicked="#ShowSidebareHome" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #006083;" text="Home" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin></Label>
+                        <Label fx:id="SidebareUserMangments" alignment="CENTER" onMouseClicked="#ShowSidebareUserMangments" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #006083;" text="User Mangments" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="SidebareBookMangments" alignment="CENTER" onMouseClicked="#ShowSidebareBookMangments" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #006083;" text="Book Mangment" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="SidebareStatistic" alignment="CENTER" onMouseClicked="#ShowSidebareStatistic" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #006083;" text="Statistic" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="SidebareLougout" alignment="CENTER" onMouseClicked="#ShowSidebareLougout" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: red;" text="Logout" textFill="WHITE" />
+                     </children>
+                     <padding>
+                        <Insets top="25.0" />
+                     </padding></VBox>
+               </left>
+               <center>
+                  <AnchorPane prefHeight="531.0" prefWidth="1574.0" style="-fx-border-color: white; -fx-border-width: 4;" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane fx:id="anchorePaneHome" prefHeight="200.0" prefWidth="200.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <Label alignment="CENTER" layoutX="62.0" layoutY="239.0" prefHeight="119.0" prefWidth="644.0" text="Welcom admin" textFill="WHITE">
+                                 <font>
+                                    <Font name="Arial Narrow" size="96.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="anchorePaneUserMangments" layoutX="14.4" layoutY="12.8" prefHeight="649.0" prefWidth="1568.0" visible="false" AnchorPane.bottomAnchor="32.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="9.0">
+                           <children>
+                              <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #006083;">
+                                 <children>
+                                    <VBox alignment="TOP_CENTER" layoutX="129.0" layoutY="24.0" prefHeight="481.0" prefWidth="403.0" style="-fx-border-color: white;" AnchorPane.bottomAnchor="-40.0" AnchorPane.leftAnchor="8.0" AnchorPane.rightAnchor="-211.0" AnchorPane.topAnchor="8.0">
+                                       <children>
+                                          <Label alignment="TOP_LEFT" style="-fx-text-fill: white;" text="User Data" textAlignment="CENTER" textFill="WHITE">
+                                             <font>
+                                                <Font name="System Bold" size="29.0" />
+                                             </font>
+                                          </Label>
+                                          <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                                             <children>
+                                                <ImageView fx:id="UserProfileImage" fitHeight="105.0" fitWidth="170.0" onMouseClicked="#UploadUserImageProfile" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/IMG-20240821-WA0007.jpg" />
+                                                   </image>
+                                                </ImageView>
+                                                <Label style="-fx-text-fill: white;" text="User Profile Image" textFill="WHITE" />
+                                                <Label fx:id="profilePicterLabelError" alignment="CENTER" prefHeight="18.0" prefWidth="196.0" style="-fx-text-fill: #ae0d0d;" textFill="#ae0d0d" />
+                                             </children>
+                                          </VBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Full Name" textFill="WHITE" />
+                                                      <TextField fx:id="fullNameTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter FullName" style="-fx-background-color: white;" />
+                                                      <Label fx:id="fullNameLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Role" />
+                                                      <ComboBox fx:id="roleComboBox" prefHeight="45.0" prefWidth="222.0" promptText="Select Role" />
+                                                      <Label fx:id="roleLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="UserName" textFill="WHITE" />
+                                                      <TextField fx:id="usernameTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter UserName" style="-fx-background-color: white;" />
+                                                      <Label fx:id="usernameLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Password" textFill="WHITE" />
+                                                      <PasswordField fx:id="passwordTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter Password" style="-fx-background-color: white;" />
+                                                      <Label fx:id="passwordLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Email" textFill="WHITE" />
+                                                      <TextField fx:id="emailTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter Email" style="-fx-background-color: white;" />
+                                                      <Label fx:id="emailLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Phone" textFill="WHITE" />
+                                                      <TextField fx:id="phoneTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter Phone" style="-fx-background-color: white;" />
+                                                      <Label fx:id="phoneLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                          <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox alignment="CENTER_RIGHT" prefHeight="200.0" prefWidth="350.0" spacing="15.0">
+                                                   <children>
+                                                      <Button mnemonicParsing="false" onAction="#addUser" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white;" text="Add" textFill="WHITE" />
+                                                      <Button mnemonicParsing="false" onAction="#DeleteUser" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #780000; -fx-background-radius: 10;" text="Delete" textFill="WHITE" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="350.0" spacing="15.0">
+                                                   <children>
+                                                      <Button mnemonicParsing="false" onAction="#UpdateUser" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #00720b; -fx-background-radius: 15;" text="Update" textFill="WHITE" />
+                                                      <Button mnemonicParsing="false" onAction="#CancelUser" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #007193; -fx-background-radius: 15;" text="Cancel" textFill="WHITE" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                       </children>
+                                       <padding>
+                                          <Insets bottom="15.0" left="25.0" right="25.0" top="15.0" />
+                                       </padding>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <VBox layoutX="432.8" layoutY="8.0" prefHeight="482.0" prefWidth="1131.0" style="-fx-border-color: white;" AnchorPane.bottomAnchor="11.0" AnchorPane.leftAnchor="433.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="8.0">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="1093.0" style="-fx-background-color: white;">
+                                       <children>
+                                          <Label minHeight="45.0" prefHeight="44.0" prefWidth="200.0" text="User Role Filter" textFill="#006083">
+                                             <font>
+                                                <Font name="Arial Black" size="21.0" />
+                                             </font></Label>
+                                          <ComboBox fx:id="UserRoleFilter" minHeight="45.0" onAction="#SetUserRoleFilterTableData" prefHeight="42.0" prefWidth="200.0" />
+                                       </children>
+                                       <padding>
+                                          <Insets left="15.0" />
+                                       </padding>
+                                    </HBox>
+                                    <TableView fx:id="tableVeiwUser" onMouseClicked="#SetSelectedUserToForm" prefHeight="406.0" prefWidth="1093.0">
+                                      <columns>
+                                        <TableColumn fx:id="fullNameColumn" prefWidth="155.0" text="FullName" />
+                                        <TableColumn fx:id="roleColumn" prefWidth="155.0" text="Role" />
+                                          <TableColumn fx:id="userNameColumn" prefWidth="155.0" text="UserName" />
+                                          <TableColumn fx:id="passwordColumn" prefWidth="155.0" text="Password" />
+                                          <TableColumn fx:id="emailColumn" prefWidth="155.0" text="Email" />
+                                          <TableColumn fx:id="phoneColumn" prefWidth="155.0" text="Phone" />
+                                          <TableColumn fx:id="UserimageColumn" prefWidth="155.0" text="UserImage" />
+                                      </columns>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </TableView>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="anchorePaneBookMangments" layoutX="8.8" layoutY="7.2" prefHeight="675.0" prefWidth="1577.0" visible="false" AnchorPane.bottomAnchor="12.0" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="12.0" AnchorPane.topAnchor="3.0">
+                           <children>
+                              <AnchorPane prefHeight="468.0" prefWidth="200.0" style="-fx-background-color: #006083;" AnchorPane.bottomAnchor="152.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="1368.8" AnchorPane.topAnchor="0.0">
+                                 <children>
+                                    <VBox alignment="TOP_CENTER" layoutX="129.0" layoutY="24.0" prefHeight="537.0" prefWidth="420.0" style="-fx-border-color: white;" AnchorPane.bottomAnchor="-102.0" AnchorPane.leftAnchor="8.0" AnchorPane.rightAnchor="-228.0" AnchorPane.topAnchor="8.0">
+                                       <children>
+                                          <Label alignment="TOP_LEFT" prefHeight="43.0" prefWidth="149.0" style="-fx-text-fill: white;" text="Book Data" textAlignment="CENTER" textFill="WHITE">
+                                             <font>
+                                                <Font name="System Bold" size="29.0" />
+                                             </font>
+                                          </Label>
+                                          <HBox prefHeight="162.0" prefWidth="367.0" style="-fx-border-color: white; -fx-border-width: 4;">
+                                             <children>
+                                                <VBox alignment="CENTER" prefHeight="200.0" prefWidth="230.0" spacing="5.0">
+                                                   <children>
+                                                      <ImageView fx:id="FormsBookImage" fitHeight="105.0" fitWidth="147.0" onMouseClicked="#UploadFormsBookImage" pickOnBounds="true" preserveRatio="true">
+                                                         <image>
+                                                            <Image url="@../images/WhatsApp%20Image%202024-09-19%20at%203.28.25%20PM.jpeg" />
+                                                         </image>
+                                                      </ImageView>
+                                                      <Label style="-fx-text-fill: white;" text="Book Image" textFill="WHITE" />
+                                                      <Label fx:id="FormsBookImageLabelError" alignment="CENTER" prefHeight="18.0" prefWidth="196.0" style="-fx-text-fill: #ae0d0d;" textFill="#ae0d0d" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="230.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Categroy" />
+                                                      <ComboBox fx:id="FormCategroyComboBox" prefHeight="45.0" prefWidth="222.0" promptText="Select Categroy" />
+                                                      <Label fx:id="FormCategroyComboBoxLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Languages" />
+                                                      <ComboBox fx:id="LahguagesComboBox" prefHeight="45.0" prefWidth="222.0" promptText="Select Languages" />
+                                                      <Label fx:id="LahguagesComboBoxLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                             <VBox.margin>
+                                                <Insets bottom="15.0" top="25.0" />
+                                             </VBox.margin>
+                                             <padding>
+                                                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                             </padding>
+                                          </HBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Title" textFill="WHITE" />
+                                                      <TextField fx:id="titleTf" prefHeight="34.0" prefWidth="176.0" promptText="Enter Title" style="-fx-background-color: white;" />
+                                                      <Label fx:id="titleLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Author" textFill="WHITE" />
+                                                      <TextField fx:id="authorTf" prefHeight="34.0" prefWidth="176.0" promptText="Enter Author" style="-fx-background-color: white;" />
+                                                      <Label fx:id="authorLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children></VBox>
+                                             </children>
+                                          </HBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="Isbn" textFill="WHITE" />
+                                                      <TextField fx:id="isbnTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter Isbn" style="-fx-background-color: white;" />
+                                                      <Label fx:id="isbnLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="PublishDate" textFill="WHITE" />
+                                                      <TextField fx:id="publishDateTf" prefHeight="45.0" promptText="Enter PublishDate" />
+                                                      <Label fx:id="publishDateLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                          <HBox prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="PageCount" textFill="WHITE" />
+                                                      <TextField fx:id="pageCountTF" prefHeight="45.0" prefWidth="0.0" promptText="Enter PageCount" style="-fx-background-color: white;" />
+                                                      <Label fx:id="pageCountLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#df1a1a" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox prefHeight="200.0" prefWidth="350.0">
+                                                   <children>
+                                                      <Label prefWidth="300.0" style="-fx-text-fill: white;" text="CopyCount" textFill="WHITE" />
+                                                      <TextField fx:id="copyCountTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter CopyCount" style="-fx-background-color: white;" />
+                                                      <Label fx:id="copyCountLabelError" prefWidth="300.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                          </HBox>
+                                          <Label prefHeight="18.0" prefWidth="356.0" style="-fx-text-fill: white;" text="publisher" textFill="WHITE" />
+                                          <TextField fx:id="publisherTf" prefHeight="45.0" prefWidth="0.0" promptText="Enter publisher" style="-fx-background-color: white;" />
+                                          <Label fx:id="publishertLabelError" prefHeight="18.0" prefWidth="356.0" style="-fx-text-fill: #900000;" textFill="#900000" />
+                                          <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+                                             <children>
+                                                <VBox alignment="CENTER_RIGHT" prefHeight="200.0" prefWidth="350.0" spacing="15.0">
+                                                   <children>
+                                                      <Button mnemonicParsing="false" onAction="#addBook" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white;" text="Add" textFill="WHITE" />
+                                                      <Button mnemonicParsing="false" onAction="#DeleteBook" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #780000; -fx-background-radius: 10;" text="Delete" textFill="WHITE" />
+                                                   </children>
+                                                </VBox>
+                                                <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="350.0" spacing="15.0">
+                                                   <children>
+                                                      <Button mnemonicParsing="false" onAction="#UpdateBook" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #00720b; -fx-background-radius: 15;" text="Update" textFill="WHITE" />
+                                                      <Button mnemonicParsing="false" onAction="#CancelBook" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #006083; -fx-text-fill: white; -fx-border-width: 4; -fx-border-radius: 8; -fx-border-color: white; -fx-background-color: #007193; -fx-background-radius: 15;" text="Cancel" textFill="WHITE" />
+                                                   </children>
+                                                </VBox>
+                                             </children>
+                                             <VBox.margin>
+                                                <Insets top="15.0" />
+                                             </VBox.margin>
+                                          </HBox>
+                                       </children>
+                                       <padding>
+                                          <Insets bottom="10.0" left="25.0" right="25.0" top="15.0" />
+                                       </padding>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+                              <VBox prefHeight="518.0" prefWidth="1106.0" style="-fx-border-color: white;" AnchorPane.bottomAnchor="7.0" AnchorPane.leftAnchor="443.0" AnchorPane.rightAnchor="28.0" AnchorPane.topAnchor="17.0">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="1074.0" spacing="20.0" style="-fx-background-color: white;">
+                                       <children>
+                                          <Label minHeight="45.0" prefHeight="46.0" prefWidth="241.0" text="Book Category Filter" textFill="#006083">
+                                             <font>
+                                                <Font name="Arial Black" size="21.0" />
+                                             </font>
+                                          </Label>
+                                          <ComboBox fx:id="BookFilter" minHeight="39.0" onAction="#SetBookCategoryFilterTableData" prefHeight="39.0" prefWidth="200.0" />
+                                          <ImageView fitHeight="60.0" fitWidth="89.0" onMouseClicked="#ShoeAddCategoryStage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/WhatsApp%20Image%202024-09-19%20at%203.28.25%20PM.jpeg" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                       <padding>
+                                          <Insets left="15.0" />
+                                       </padding>
+                                    </HBox>
+                                    <TableView fx:id="tableVeiwBook" onMouseClicked="#SetSelectedBookToForm" prefHeight="543.0" prefWidth="1066.0">
+                                       <columns>
+                                          <TableColumn fx:id="titleColumn" prefWidth="129.60004043579102" text="Title" />
+                                          <TableColumn fx:id="authorColumn" prefWidth="103.20001220703125" text="Author" />
+                                          <TableColumn fx:id="catgeoryColumn" prefWidth="108.79997253417969" text="Category" />
+                                          <TableColumn fx:id="isbnColumn" prefWidth="112.7999267578125" text="Isbn" />
+                                          <TableColumn fx:id="copyCountColumn" prefWidth="139.99993896484375" text="Copycont" />
+                                          <TableColumn fx:id="pageCountColumn" prefWidth="130.4000244140625" text="PageCount" />
+                                          <TableColumn fx:id="BookimageViewColumn" prefWidth="158.39990234375" text="BookImage" />
+                                          <TableColumn fx:id="LanguageColumn" prefWidth="176.80010986328125" text="Language" />
+                                       </columns>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </TableView>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                              </VBox>
+                           </children></AnchorPane>
+                        <AnchorPane fx:id="anchorePaneStatistic" layoutX="11.0" layoutY="11.0" prefHeight="666.0" prefWidth="1574.0" style="-fx-background-color: white;">
+                           <children>
+                              <AnchorPane layoutX="3.2" layoutY="4.8" prefHeight="433.0" prefWidth="182.0" style="-fx-background-color: white;" AnchorPane.bottomAnchor="229.0" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="1389.0" AnchorPane.topAnchor="5.0" />
+                              <HBox layoutX="154.0" layoutY="380.0" prefHeight="162.0" prefWidth="212.0" style="-fx-border-color: #006083; -fx-border-width: 4;">
+                                 <children>
+                                    <VBox alignment="CENTER" prefHeight="200.0" prefWidth="230.0" spacing="5.0">
+                                       <children>
+                                          <ImageView fx:id="showAdmins" fitHeight="105.0" fitWidth="147.0" onMouseClicked="#showAdminsStage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-04%20213310.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label alignment="CENTER" prefHeight="18.0" prefWidth="58.0" text="Admin" textFill="#006083">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="adminNumber" alignment="CENTER" prefHeight="18.0" prefWidth="63.0" style="-fx-background-color: #006083;" textFill="WHITE" />
+                                          <Label fx:id="FormsBookImageLabelError11" alignment="CENTER" prefHeight="18.0" prefWidth="196.0" style="-fx-text-fill: #ae0d0d;" textFill="#ae0d0d" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </padding>
+                              </HBox>
+                              <ImageView fx:id="showSubscribers" fitHeight="150.0" fitWidth="200.0" layoutX="520.0" layoutY="77.0" onMouseClicked="#showSubscribersStage" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/لقطة%20الشاشة%202025-01-04%20213059.png" />
+                                 </image>
+                              </ImageView>
+                              <HBox layoutX="595.0" layoutY="382.0" prefHeight="162.0" prefWidth="212.0" style="-fx-border-color: #006083; -fx-border-width: 4;">
+                                 <children>
+                                    <VBox alignment="CENTER" prefHeight="200.0" prefWidth="230.0" spacing="5.0">
+                                       <children>
+                                          <ImageView fx:id="showLibrarian" fitHeight="105.0" fitWidth="147.0" onMouseClicked="#showLibrarianSage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-04%20213337.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label alignment="CENTER" prefHeight="18.0" prefWidth="86.0" text="Librarian" textFill="#006083">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="librarianNumber" alignment="CENTER" prefHeight="18.0" prefWidth="72.0" style="-fx-background-color: #006083;" textFill="WHITE" />
+                                          <Label fx:id="FormsBookImageLabelError1" alignment="CENTER" prefHeight="18.0" prefWidth="196.0" style="-fx-text-fill: #ae0d0d;" textFill="#ae0d0d" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </padding>
+                              </HBox>
+                              <HBox layoutX="1119.0" layoutY="372.0" prefHeight="162.0" prefWidth="212.0" style="-fx-border-color: #006083; -fx-border-width: 4;">
+                                 <children>
+                                    <VBox alignment="CENTER" prefHeight="200.0" prefWidth="230.0" spacing="5.0">
+                                       <children>
+                                          <ImageView fx:id="showUsers" fitHeight="105.0" fitWidth="147.0" onMouseClicked="#showLUsersSage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-04%20213352.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label alignment="CENTER" prefHeight="18.0" prefWidth="62.0" text="User" textFill="#006083">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="userNumber" alignment="CENTER" prefHeight="18.0" prefWidth="72.0" style="-fx-background-color: #006083;" textFill="WHITE" />
+                                          <Label fx:id="FormsBookImageLabelError111" alignment="CENTER" prefHeight="18.0" prefWidth="196.0" style="-fx-text-fill: #ae0d0d;" textFill="#ae0d0d" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </padding>
+                              </HBox>
+                              <Label alignment="CENTER" layoutX="517.0" layoutY="49.0" prefHeight="27.0" prefWidth="174.0" text="All user in system" textFill="#006083">
+                                 <font>
+                                    <Font name="System Bold" size="18.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="subscribersNumber" alignment="CENTER" layoutX="550.0" layoutY="235.0" prefHeight="18.0" prefWidth="101.0" style="-fx-background-color: #006083;" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                     <BorderPane.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </BorderPane.margin>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>

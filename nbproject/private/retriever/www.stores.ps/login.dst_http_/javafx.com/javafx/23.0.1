@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html>
+	<head>
+		<title>Stores</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta http-equiv="pragma" content="no-cache" />
+		<meta http-equiv="expires" content="-1" />
+		<link rel="shortcut icon" href="img/corner.png" type="image/x-icon">
+		<link rel="icon" href="img/corner.png" type="image/x-icon">
+		<link rel="stylesheet" href="css/custom.bootstrap.min.css">
+		<link rel="stylesheet" href="css/custom.css">
+	</head>
+	<body class="bg-img">
+		
+		<form name="sendin" action="http://www.stores.ps/login" method="post">
+			<input type="hidden" name="username" />
+			<input type="hidden" name="password" />
+			<input type="hidden" name="dst" value="http://javafx.com/javafx/23.0.1" />
+			<input type="hidden" name="popup" value="true" />
+		</form>
+		<script type="text/javascript" src="js/md5.js"></script>
+		<script type="text/javascript">
+		function doLogin() {
+			document.sendin.username.value = document.login.username.value;
+			document.sendin.password.value = hexMD5('\355' + document.login.password.value + '\302\116\067\322\232\362\346\123\160\366\252\325\332\357\045\226');
+			document.sendin.submit();
+			return false;
+		}
+		</script>
+				<div class="jumbroton">
+			<div class="col-md-4 col-md-offset-4 text-center">
+				<img class="logo" src="img/moh.png">
+				<div class="notice"> 	<span class="text-center" style="color: green; font-size: 15px ;font-weight: bold">وزارة الصحة الفلسطينية</span> </div>
+				<fieldset class="fieldset title">
+
+					<legend align="center" class="legend">
+						<span class="text-center"></span>
+					</legend>
+				</fieldset>
+				<div id="error" class='error'>
+										<script type="text/javascript">
+					var error="";
+					if(error=="credit limit reached"){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>انتهاء الكرت الخاص بك <b></b> خطأ</div>');
+						}
+					else if(error=="uptime limit reached"){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>انتهاء الوقت الخاص بك <b></b> خطأ</div>');
+						}
+					else if(error=="download limit reached"){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>انتهاء حجم التحميل <b></b> خطأ</div>');
+						}
+					else if(error=="no valid profile found"){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>انتهاء صلاحية الاستخدام<b></b> خطأ</div>');
+						}
+					else if(error=="invalid password"){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>اسم المستخدم أو كلمة المرور خطأ</div>');
+						}
+					else if(error=="simultaneous session limit reached") {
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>المستخدم <b></b> مسجل دخول مسبقاً</div>');
+						}
+					else if(error=="invalid calling-station-id") {
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i>المستخدم <b></b>الحساب مرتبط بجهاز اخر </div>');
+						}
+					else if(error){
+						document.write('<div class="alert alert-danger"><i class="icon-attention-circled"></i></div>');
+					}
+					</script>
+				</div>
+	<div class="notice" style="color: blue; font-size: 13px ;font-weight: bold"><br /></div><br />
+
+				<form name="login" action="http://www.stores.ps/login" method="post"  onSubmit="return doLogin()" >
+					<input type="hidden" name="dst" value="http://javafx.com/javafx/23.0.1" />
+					<input type="hidden" name="popup" value="true" />
+					<div class="form-group">
+						<input type="text" class="form-control text-center input-login" name="username"  placeholder="username" value="" required="required" autocomplete="off">
+					</div>
+					<div class="form-group">
+						<input type="password" class="form-control text-center input-login" name="password"  placeholder="password" required="required" autocomplete="off">
+					</div>
+					<div class="form-group text-center">
+						<button type="submit" class="btn btn-success">تسجيل الدخول</button>
+					</div>
+					<div class="form-group text-center">
+						<p class="p" style="color:red" >نتمني لكم دوام الصحة والعافية</p>
+					</div>
+				</form>
+			</div>
+			<div class="col-md-4 col-md-offset-4 text-center copyright">
+				<fieldset class="fieldset">
+					<legend align="center" class="legend">
+						<span class="icon-copyright text-center copyright">قسم الحاسوب والشبكات</span>
+					</legend>
+				</fieldset>
+				<div class="cs">
+					
+				</div>
+			</div>
+			<div id="modal-notice" class="modal fade" role="dialog" data-backdrop="static">
+				<div class="modal-dialog modal-sm">
+					<!-- Modal content-->
+					<div class="modal-content">
+						<div class="text-warning modal-header">
+							<h4 class="modal-title text-center icon-attention-circled">Oops..</h4>
+						</div>
+						<div class="modal-body">
+							<h4>Hello.. </h4>
+							<p></p>
+							<p></p>
+							<p> <a href="paket.html"></a> </p>
+						</div>
+						<div class="modal-footer">
+							<button type="button" class="btn btn-default btn-sm center-block" data-dismiss="modal">OK</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script src="js/jquery.min.js"></script>
+		<script src="js/bootstrap.min.js"></script>
+		<script language="JavaScript">
+		if(error=="no valid profile found"){
+		$("#modal-notice").modal('show');
+	    }
+		var margin=10;
+		var speed=20;
+		var times=4;
+		for(var i=0;i<times;i++){
+		$("#error").animate({'margin-left':"+="+(margin=-margin)+'px'},speed);
+		$("#error").animate({'margin-right':"+="+(margin=-margin)+'px'},speed);
+		$("#error").animate({'margin-right':"+="+(margin=-margin)+'px'},speed);
+		$("#error").animate({'margin-left':"+="+(margin=-margin)+'px'},speed);
+		}
+		</script>
+		
+
+<script id="intergram" type="text/javascript" src="https://www.intergram.xyz/js/widget.js"></script>
+	</body>
+</html>

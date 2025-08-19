@@ -1,0 +1,56 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+.selected{
+    -fx-border-width:4; 
+    -fx-border-color:#00a9a9; 
+    -fx-text-fill:white; 
+    -fx-font-weight:bolder; 
+
+
+}
+.sidebare-label{
+    -fx-text-fill:white; 
+
+}
+
+.combo-box.valid{
+     -fx-border-color:green; 
+    -fx-border-width:4px; 
+}
+
+.combo-box.invalid{
+     -fx-border-color:#890000; 
+    -fx-border-width:4px; 
+    
+}
+
+.btn_Borrow_Borrow{
+    -fx-background-color:#00b3be;
+     -fx-text-fill:white; 
+}
+
+.btn_Borrow_pending{
+      -fx-background-color:#bf005d;
+       -fx-text-fill:white; 
+   
+}
+.btn_Borrow_approved{
+      -fx-background-color:#195e00;
+       -fx-text-fill:white; 
+}
+
+.VboxStyle{
+    
+    -fx-border-color:  #006083; 
+    -fx-border-width: 4; 
+    -fx-padding: 10; 
+    -fx-margin: 10; 
+    -fx-spacing: 10; 
+    -fx-alignment: center; 
+}

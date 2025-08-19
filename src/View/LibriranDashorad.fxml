@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="900.0" prefWidth="1800.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LibriranDashoradController">
+    <stylesheets>
+        <URL value="@/Style/librirandashorad.css" />
+    </stylesheets>
+   <children>
+      <AnchorPane layoutX="200.0" layoutY="37.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #004d31;" AnchorPane.bottomAnchor="8.0" AnchorPane.leftAnchor="8.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="8.0">
+         <children>
+            <BorderPane layoutX="230.0" layoutY="69.0" prefHeight="200.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <top>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: white; -fx-border-width: 4; -fx-border-color: #004d31;" BorderPane.alignment="CENTER">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="900.0">
+                           <children>
+                              <ImageView fx:id="UserProfileImage" fitHeight="53.0" fitWidth="77.0" onMouseClicked="#ShowUserProfileStage" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/IMG-20240821-WA0007.jpg" />
+                                 </image></ImageView>
+                              <Label fx:id="UserProfileFullname" prefWidth="200.0" text="User Full Name" />
+                           </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" />
+                           </padding>
+                        </VBox>
+                        <VBox alignment="CENTER_RIGHT" prefHeight="200.0" prefWidth="900.0">
+                           <children>
+                              <ImageView fitHeight="50.0" fitWidth="29.0" onMouseClicked="#Logout" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/IMG-20220806-WA0020.jpg" />
+                                 </image></ImageView>
+                           </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" />
+                           </padding>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </top>
+               <left>
+                  <VBox prefHeight="200.0" prefWidth="200.0" spacing="2.0" style="-fx-background-color: white; -fx-border-width: 4; -fx-border-color: #004d31;" BorderPane.alignment="CENTER">
+                     <children>
+                        <Label fx:id="SidebareHome" alignment="CENTER" onMouseClicked="#ShowSidebareHome" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #004d31;" text="Home" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin></Label>
+                        <Label fx:id="SidebareBorrowBookMangments" alignment="CENTER" onMouseClicked="#ShowSidebareBorrowBookMangments" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #004d31;" text="Borrow Book Mangments" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="SidebareStatistics" alignment="CENTER" onMouseClicked="#ShowSidebareStatistics" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #004d31;" text="Statistics" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="SidebareLogut" alignment="CENTER" onMouseClicked="#ShowSidebareLougut" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: red;" text="Logout" textFill="WHITE" />
+                     </children>
+                     <padding>
+                        <Insets top="25.0" />
+                     </padding></VBox>
+               </left>
+               <center>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: white; -fx-border-width: 4;" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane fx:id="anchorePaneHome" prefHeight="200.0" prefWidth="200.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <Label alignment="CENTER" layoutX="62.0" layoutY="239.0" prefHeight="119.0" prefWidth="644.0" text="Welcom Libriran" textFill="WHITE">
+                                 <font>
+                                    <Font name="Arial Narrow" size="96.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="anchorePaneBorrowBooksMangments" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="200.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <VBox prefHeight="674.0" prefWidth="1549.0" AnchorPane.bottomAnchor="17.0" AnchorPane.leftAnchor="11.0" AnchorPane.rightAnchor="6.0" AnchorPane.topAnchor="75.0">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="1074.0" spacing="20.0">
+                                       <children>
+                                          <ComboBox fx:id="FilterStatus" minHeight="39.0" onAction="#StatusFilterTableData" prefHeight="39.0" prefWidth="200.0" promptText="Select Status" />
+                                       </children>
+                                       <padding>
+                                          <Insets left="15.0" />
+                                       </padding>
+                                    </HBox>
+                                    <TableView fx:id="TableViewBorrow" onMouseClicked="#SetSelectedBookToForm" prefHeight="592.0" prefWidth="1518.0">
+                                       <columns>
+                                          <TableColumn fx:id="UserIDColumn" prefWidth="190.0" text="User ID" />
+                                          <TableColumn fx:id="UserNameColumn" prefWidth="190.0" text="UserName" />
+                                          <TableColumn fx:id="UserimageViewColumn" prefWidth="190.0" text="User Image" />
+                                          <TableColumn fx:id="BookIdColumn" prefWidth="190.0" text="Book id" />
+                                          <TableColumn fx:id="BookTitleColumn" prefWidth="178.4000244140625" text="Book Title" />
+                                          <TableColumn fx:id="BookImageColumn" prefWidth="184.00006103515625" text="Book Image" />
+                                          <TableColumn fx:id="StatusBorrowColumn" prefWidth="186.39990234375" text="Status Borrow" />
+                                          <TableColumn fx:id="actionColumn" prefWidth="213.5999755859375" text="Action" />
+                                       </columns>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </TableView>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                              </VBox>
+                              <Label alignment="CENTER" layoutX="296.0" layoutY="28.0" prefHeight="35.0" prefWidth="378.0" text="Borrow Book Managments" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="24.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                       <AnchorPane fx:id="anchorePaneStatisticsMangments" layoutX="20.0" layoutY="20.0" prefHeight="200.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="8.0" layoutY="8.0" prefHeight="747.0" prefWidth="1550.0" style="-fx-background-color: white; -fx-border-width: 4;">
+                                 <children>
+                                    <VBox layoutX="60.0" layoutY="438.0" prefHeight="251.0" prefWidth="261.0" style="-fx-border-color: #004d31; -fx-border-width: 4;">
+                                       <children>
+                                          <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#showBooksBorrowedStage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-05%20191548.png" />
+                                             </image>
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                          </ImageView>
+                                          <Label text="All Borrowed Book" textFill="#053e14">
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="borrowedNumber" alignment="CENTER" prefHeight="22.0" prefWidth="142.0" style="-fx-background-color: #004d31;" textFill="WHITE">
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                          </Label>
+                                       </children>
+                                    </VBox>
+                                    <VBox layoutX="523.0" layoutY="444.0" prefHeight="251.0" prefWidth="261.0" style="-fx-border-color: #004d31; -fx-border-width: 4;">
+                                       <children>
+                                          <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#showBooksPendingStage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-05%20191608.png" />
+                                             </image>
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                          </ImageView>
+                                          <Label alignment="CENTER" prefHeight="27.0" prefWidth="127.0" text="Pending Book" textFill="#053e14">
+                                             <font>
+                                                <Font name="System Bold" size="18.0" />
+                                             </font>
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                          </Label>
+                                          <Label fx:id="pendingNumber" alignment="CENTER" prefHeight="18.0" prefWidth="127.0" style="-fx-background-color: #004d31;" textFill="WHITE">
+                                             <VBox.margin>
+                                                <Insets bottom="5.0" left="20.0" right="20.0" top="5.0" />
+                                             </VBox.margin>
+                                          </Label>
+                                       </children>
+                                    </VBox>
+                                    <VBox layoutX="1009.0" layoutY="444.0" prefHeight="251.0" prefWidth="261.0" style="-fx-border-color: #004d31; -fx-border-width: 4;">
+                                       <children>
+                                          <ImageView fitHeight="150.0" fitWidth="200.0" onMouseClicked="#showBooksAprovedStage" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/لقطة%20الشاشة%202025-01-05%20191624.png" />
+                                             </image>
+                                             <VBox.margin>
+                                                <Insets bottom="10.0" left="25.0" right="25.0" top="10.0" />
+                                             </VBox.margin>
+                                          </ImageView>
+                                          <Label alignment="CENTER" prefHeight="27.0" prefWidth="136.0" text="Approved Book" textFill="#053e29">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                             <VBox.margin>
+                                                <Insets bottom="10.0" left="25.0" right="25.0" top="10.0" />
+                                             </VBox.margin>
+                                          </Label>
+                                          <Label fx:id="aprovedNumber" alignment="CENTER" prefHeight="18.0" prefWidth="137.0" style="-fx-background-color: #004d31;" textFill="WHITE">
+                                             <VBox.margin>
+                                                <Insets bottom="10.0" left="25.0" right="25.0" top="10.0" />
+                                             </VBox.margin>
+                                          </Label>
+                                       </children>
+                                    </VBox>
+                                    <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="481.0" layoutY="79.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/لقطة%20الشاشة%202025-01-05%20191520.png" />
+                                       </image>
+                                    </ImageView>
+                                    <Label alignment="CENTER" layoutX="496.0" layoutY="40.0" prefHeight="27.0" prefWidth="187.0" text="All Book IN System" textFill="#053e29">
+                                       <font>
+                                          <Font name="System Bold Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="booksNumber" alignment="CENTER" layoutX="506.0" layoutY="234.0" prefHeight="30.0" prefWidth="164.0" style="-fx-background-color: #004d31;" textFill="WHITE">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font></Label>
+                                 </children>
+                              </AnchorPane>
+                           </children></AnchorPane>
+                     </children>
+                     <BorderPane.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </BorderPane.margin>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>
